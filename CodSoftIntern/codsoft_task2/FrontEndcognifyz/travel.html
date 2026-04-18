@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust | Discover Your Next Adventure</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <meta name="description" content="Explore stunning destinations and book your dream vacation today with Wanderlust.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <i class="ri-compass-3-fill"></i> Wanderlust
+            </a>
+            <nav class="nav-links">
+                <a href="#" class="active">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#tours">Tours</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline">Log in</a>
+                <a href="#" class="btn btn-primary">Sign up</a>
+            </div>
+            <div class="menu-btn">
+                <i class="ri-menu-3-line"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="assets/images/hero_bg_1775200388209.png" alt="Pristine Tropical Beach">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <h1 class="hero-title">Discover the World's<br><span class="text-gradient">Hidden Wonders</span></h1>
+            <p class="hero-subtitle">Experience unforgettable journeys tailored just for you. Explore exotic locations, vibrant cultures, and stunning landscapes.</p>
+            
+            <!-- Floating Search Widget -->
+            <div class="search-widget">
+                <div class="search-item">
+                    <i class="ri-map-pin-line"></i>
+                    <div class="search-text">
+                        <label>Location</label>
+                        <input type="text" placeholder="Where are you going?">
+                    </div>
+                </div>
+                <!-- Divider -->
+                <div class="divider"></div>
+                <div class="search-item">
+                    <i class="ri-calendar-line"></i>
+                    <div class="search-text">
+                        <label>Date</label>
+                        <input type="text" placeholder="When is your trip?">
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div class="search-item">
+                    <i class="ri-user-line"></i>
+                    <div class="search-text">
+                        <label>Guests</label>
+                        <input type="text" placeholder="Add guests">
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-search">
+                    <i class="ri-search-line"></i> Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-subtitle">Handpicked locations for your next breathtaking escape.</p>
+            </div>
+            
+            <div class="cards-grid">
+                <!-- Card 1: Santorini -->
+                <article class="destination-card">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/dest_santorini_1775200405483.png" alt="Santorini, Greece" class="card-img">
+                        <div class="card-badge">Top Rated</div>
+                        <div class="card-heart">
+                            <i class="ri-heart-3-line"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="location-row">
+                            <span class="location"><i class="ri-map-pin-2-fill"></i> Greece</span>
+                            <span class="rating"><i class="ri-star-s-fill"></i> 4.9</span>
+                        </div>
+                        <h3 class="card-title">Santorini Island Getaway</h3>
+                        <p class="card-desc">Experience breathtaking sunsets and iconic white architecture over the Aegean Sea.</p>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-value">$1,200</span> / person
+                            </div>
+                            <button class="btn btn-outline btn-sm">Explore</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2: Swiss Alps -->
+                <article class="destination-card">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/dest_swiss_alps_1775200426103.png" alt="Swiss Alps, Switzerland" class="card-img">
+                        <div class="card-badge bg-trending">Trending</div>
+                        <div class="card-heart">
+                            <i class="ri-heart-3-line"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="location-row">
+                            <span class="location"><i class="ri-map-pin-2-fill"></i> Switzerland</span>
+                            <span class="rating"><i class="ri-star-s-fill"></i> 4.8</span>
+                        </div>
+                        <h3 class="card-title">Swiss Alps Adventure</h3>
+                        <p class="card-desc">Trek through lush valleys and gaze upon magnificent snow-capped mountains.</p>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-value">$950</span> / person
+                            </div>
+                            <button class="btn btn-outline btn-sm">Explore</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3: Kyoto -->
+                <article class="destination-card">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/dest_kyoto_1775200460231.png" alt="Kyoto, Japan" class="card-img">
+                        <div class="card-heart">
+                            <i class="ri-heart-3-line"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="location-row">
+                            <span class="location"><i class="ri-map-pin-2-fill"></i> Japan</span>
+                            <span class="rating"><i class="ri-star-s-fill"></i> 5.0</span>
+                        </div>
+                        <h3 class="card-title">Kyoto Sakura Season</h3>
+                        <p class="card-desc">Walk among the beautiful cherry blossoms and historic traditional architecture.</p>
+                        <div class="card-footer">
+                            <div class="price">
+                                <span class="price-value">$1,450</span> / person
+                            </div>
+                            <button class="btn btn-outline btn-sm">Explore</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Ready to pack your bags?</h2>
+                <p>Join our newsletter and get exclusive discounts on your first trip.</p>
+                <form class="cta-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo">
+                    <i class="ri-compass-3-fill"></i> Wanderlust
+                </a>
+                <p>We help you find the best travel destinations, experiences, and accommodations all over the world.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ri-twitter-x-line"></i></a>
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-facebook-circle-fill"></i></a>
+                    <a href="#"><i class="ri-youtube-fill"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Travel Blog</a>
+                <a href="#">Reviews</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <a href="#">FAQ</a>
+                <a href="#">Contact Support</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p><i class="ri-map-pin-line"></i> 123 Travel Avenue, NY</p>
+                <p><i class="ri-phone-line"></i> +1 (123) 456-7890</p>
+                <p><i class="ri-mail-line"></i> hello@wanderlust.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Wanderlust. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script for sticky navbar and interactions -->
+    <script>
+        // Sticky Navbar
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if(window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Simple interactive buttons
+        document.querySelectorAll('.card-heart').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const icon = this.querySelector('i');
+                if(icon.classList.contains('ri-heart-3-line')) {
+                    icon.classList.replace('ri-heart-3-line', 'ri-heart-3-fill');
+                    icon.style.color = 'var(--accent-color)';
+                } else {
+                    icon.classList.replace('ri-heart-3-fill', 'ri-heart-3-line');
+                    icon.style.color = 'inherit';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
